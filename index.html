@@ -18,10 +18,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:type" content="website">
 <meta property="og:title" content="Licenciamento Ambiental para Empresas | Pamela Neto Consultoria Ambiental">
 <meta property="og:description" content="Orientação técnica para obter, renovar ou regularizar licenças ambientais. Atendimento em Itatiba, Campinas e região.">
-<meta property="og:image" content="https://pamelaneto.com.br/licenciamento-ambiental-empresas/assets/pamela-hero.jpg">
 <meta property="og:locale" content="pt_BR">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23F6EFE7'/%3E%3Cpath d='M30 62 C30 40, 48 26, 70 30 C66 46, 54 58, 30 62 Z' fill='%235B2A5C'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23FFFFFF'/%3E%3Cpath d='M30 62 C30 40, 48 26, 70 30 C66 46, 54 58, 30 62 Z' fill='%233F6B56'/%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +31,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Pamela Neto Consultoria Ambiental",
-  "image": "https://pamelaneto.com.br/licenciamento-ambiental-empresas/assets/pamela-hero.jpg",
   "description": "Consultoria ambiental especializada em licenciamento, regularização e gestão de obrigações ambientais para empresas.",
   "areaServed": ["Itatiba", "Campinas", "Atibaia", "Jarinu", "Bragança Paulista", "Valinhos", "Vinhedo"],
   "address": {
@@ -50,21 +48,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <style>
   :root{
-    --cream:#FAF6F0;
-    --paper:#F6EFE6;
+    --cream:#FFFFFF;
+    --paper:#F2F7F4;
     --white:#FFFFFF;
-    --ink:#281a2b;
-    --ink-soft:#5a4a5c;
-    --purple:#5B2A5C;
-    --purple-deep:#3A1A3C;
-    --purple-tint:#F1E6EF;
-    --lilac:#A982B7;
+    --ink:#1B2A24;
+    --ink-soft:#4A5A52;
+    --green:#3F6B56;
+    --green-deep:#2C4E3E;
+    --green-tint:#E9F1EC;
     --sage:#3F6B56;
     --sage-deep:#2C4E3E;
     --sage-light:#AED3C2;
     --sage-tint:#E9F1EC;
-    --line:rgba(40,26,43,0.12);
-    --shadow: 0 30px 60px -25px rgba(58,26,60,0.35);
+    --line:rgba(27,42,36,0.12);
+    --shadow: 0 30px 60px -25px rgba(30,60,46,0.35);
     --radius-lg: 28px;
     --radius-md: 18px;
     --radius-sm: 10px;
@@ -90,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-weight:560;
     letter-spacing:-0.01em;
     margin:0;
-    color:var(--purple-deep);
+    color:var(--green-deep);
     text-wrap:balance;
   }
   p{margin:0;}
@@ -128,17 +125,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     white-space:nowrap;
   }
   .btn-primary{
-    background:var(--purple);
+    background:var(--green);
     color:var(--white);
-    box-shadow:0 14px 30px -12px rgba(91,42,92,0.55);
+    box-shadow:0 14px 30px -12px rgba(44,78,62,0.55);
   }
-  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 18px 36px -12px rgba(91,42,92,0.65); background:var(--purple-deep); }
+  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 18px 36px -12px rgba(44,78,62,0.65); background:var(--green-deep); }
   .btn-ghost{
     background:transparent;
-    color:var(--purple-deep);
-    border:1.5px solid rgba(58,26,60,0.3);
+    color:var(--green-deep);
+    border:1.5px solid rgba(30,60,46,0.3);
   }
-  .btn-ghost:hover{ border-color:var(--purple-deep); background:var(--purple-tint); }
+  .btn-ghost:hover{ border-color:var(--green-deep); background:var(--green-tint); }
   .btn svg{width:19px; height:19px; flex:none;}
 
   /* No load-time entrance animation: content renders fully visible on the first
@@ -149,18 +146,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ===== Topbar ===== */
   .topbar{
     position:sticky; top:0; z-index:50;
-    background:rgba(250,246,240,0.88);
+    background:rgba(255,255,255,0.92);
     backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line);
   }
   .topbar .wrap{
-    display:flex; align-items:center; justify-content:space-between;
+    display:flex; align-items:center; justify-content:flex-end;
     padding-top:14px; padding-bottom:14px;
   }
-  .logo{ display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .logo-mark{ width:34px; height:34px; color:var(--purple); flex:none; }
-  .logo-text{ font-family:'Fraunces', serif; font-weight:560; font-size:19px; color:var(--purple-deep); line-height:1.1; }
-  .logo-text small{ display:block; font-family:'Archivo',sans-serif; font-weight:500; font-size:10.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--sage-deep); margin-top:2px; }
+  .logo-mark{ width:34px; height:34px; color:var(--green); flex:none; }
   .topbar-contact{ display:flex; align-items:center; gap:18px; }
   .topbar-phone{ display:flex; align-items:center; gap:7px; font-size:14.5px; font-weight:600; color:var(--ink); text-decoration:none; }
   .topbar-phone svg{ width:16px; height:16px; color:var(--sage-deep); }
@@ -183,28 +177,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cred-item svg{ width:20px; height:20px; color:var(--sage-deep); flex:none; }
 
   .hero-visual{ position:relative; }
-  .hero-photo-frame{
-    position:relative; border-radius:var(--radius-lg);
-    overflow:hidden; box-shadow:var(--shadow);
-    border:6px solid var(--white);
+  .hero-panel{
+    position:relative; border-radius:var(--radius-lg); overflow:hidden;
+    background:linear-gradient(160deg, var(--green-deep), var(--sage) 75%);
+    box-shadow:var(--shadow); min-height:420px;
+    display:flex; align-items:flex-end; padding:32px;
   }
-  .hero-photo-frame img{ width:100%; height:100%; object-fit:cover; aspect-ratio:770/940; }
+  .hero-panel::before{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(420px 260px at 85% 10%, rgba(174,211,194,0.28), transparent 65%);
+  }
+  .hero-panel-leaf{ position:absolute; right:-40px; top:-30px; width:380px; height:380px; color:var(--sage-light); opacity:0.5; }
   .hero-badge{
-    position:absolute; left:-24px; bottom:34px;
+    position:relative; z-index:1;
     background:var(--white); border-radius:var(--radius-md);
-    padding:16px 20px; box-shadow:0 20px 40px -18px rgba(58,26,60,0.4);
-    display:flex; align-items:center; gap:12px; max-width:230px;
+    padding:16px 20px; box-shadow:0 20px 40px -18px rgba(30,60,46,0.4);
+    display:flex; align-items:center; gap:14px; max-width:300px;
     border:1px solid var(--line);
   }
-  .hero-badge .num{ font-family:'Fraunces',serif; font-size:26px; font-weight:650; color:var(--purple); line-height:1; }
+  .hero-badge .num{ font-family:'Fraunces',serif; font-size:26px; font-weight:650; color:var(--green); line-height:1; }
   .hero-badge .lbl{ font-size:12.5px; color:var(--ink-soft); line-height:1.3; }
 
   @media (max-width:960px){
     .hero .wrap{ grid-template-columns:1fr; gap:40px; }
     /* headline, subheadline and CTA render before the photo on mobile,
        matching the audit's "CTA antes da imagem" guidance */
-    .hero-visual{ max-width:420px; margin:0 auto; }
-    .hero-badge{ left:14px; }
+    .hero-visual{ max-width:560px; width:100%; }
+    .hero-panel{ min-height:230px; }
   }
 
   /* ===== Section shells ===== */
@@ -214,7 +213,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .section-head h2{ font-size:clamp(28px,3.2vw,40px); line-height:1.16; margin-top:16px; }
   .section-head p{ margin-top:16px; font-size:17px; color:var(--ink-soft); line-height:1.65; text-wrap:balance; }
   .divider-leaf{ display:flex; justify-content:center; padding:0; }
-  .divider-leaf svg{ width:64px; height:auto; color:var(--lilac); opacity:0.7; }
+  .divider-leaf svg{ width:64px; height:auto; color:var(--sage-light); opacity:0.7; }
 
   /* ===== Problem cards ===== */
   .bg-paper{ background:var(--paper); }
@@ -224,7 +223,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     padding:30px 24px; border:1px solid var(--line);
     transition:transform .3s ease, box-shadow .3s ease;
   }
-  .situation-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -22px rgba(58,26,60,0.3); }
+  .situation-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -22px rgba(30,60,46,0.3); }
   .situation-card .icon{ width:44px; height:44px; border-radius:12px; background:var(--sage-tint); display:flex; align-items:center; justify-content:center; margin-bottom:18px; }
   .situation-card .icon svg{ width:22px; height:22px; color:var(--sage-deep); }
   .situation-card p{ font-size:15.5px; font-weight:600; color:var(--ink); line-height:1.45; }
@@ -234,12 +233,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ===== Solution cards ===== */
   .grid-2x2{ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
   .scope-card{ padding:32px; border-radius:var(--radius-md); background:var(--white); border:1px solid var(--line); }
-  .scope-card h3{ font-size:19px; font-family:'Archivo',sans-serif; font-weight:700; color:var(--purple-deep); margin-bottom:10px; }
+  .scope-card h3{ font-size:19px; font-family:'Archivo',sans-serif; font-weight:700; color:var(--green-deep); margin-bottom:10px; }
   .scope-card p{ font-size:15.5px; color:var(--ink-soft); line-height:1.6; }
   @media (max-width:760px){ .grid-2x2{ grid-template-columns:1fr; } }
 
   .mid-cta{
-    margin-top:56px; background:var(--purple-deep); border-radius:var(--radius-lg);
+    margin-top:56px; background:var(--green-deep); border-radius:var(--radius-lg);
     padding:44px 48px; display:flex; align-items:center; justify-content:space-between; gap:32px;
     color:var(--white); position:relative; overflow:hidden;
   }
@@ -249,7 +248,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .mid-cta-text h3{ color:var(--white); font-size:22px; margin-bottom:8px; }
   .mid-cta-text p{ color:rgba(255,255,255,0.75); font-size:15px; max-width:440px; }
-  .mid-cta .btn-primary{ background:var(--sage-light); color:var(--purple-deep); box-shadow:none; flex:none; }
+  .mid-cta .btn-primary{ background:var(--sage-light); color:var(--green-deep); box-shadow:none; flex:none; }
   .mid-cta .btn-primary:hover{ background:var(--white); }
   @media (max-width:760px){ .mid-cta{ flex-direction:column; align-items:flex-start; padding:34px; } }
 
@@ -257,16 +256,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .process-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; }
   .process-row::before{
     content:""; position:absolute; top:23px; left:12%; right:12%; height:1px;
-    background:repeating-linear-gradient(to right, var(--lilac) 0 8px, transparent 8px 16px);
+    background:repeating-linear-gradient(to right, var(--sage-light) 0 8px, transparent 8px 16px);
   }
   .process-step{ padding:0 18px; position:relative; z-index:1; }
   .step-num{
-    width:46px; height:46px; border-radius:50%; background:var(--purple);
+    width:46px; height:46px; border-radius:50%; background:var(--green);
     color:var(--white); font-family:'Fraunces',serif; font-weight:650; font-size:18px;
     display:flex; align-items:center; justify-content:center; margin-bottom:22px;
-    box-shadow:0 10px 22px -10px rgba(91,42,92,0.6);
+    box-shadow:0 10px 22px -10px rgba(44,78,62,0.6);
   }
-  .process-step h3{ font-size:17px; font-family:'Archivo',sans-serif; font-weight:700; margin-bottom:8px; color:var(--purple-deep); }
+  .process-step h3{ font-size:17px; font-family:'Archivo',sans-serif; font-weight:700; margin-bottom:8px; color:var(--green-deep); }
   .process-step p{ font-size:15px; color:var(--ink-soft); line-height:1.55; }
   .process-note{ margin-top:40px; font-size:14px; color:var(--ink-soft); border-left:3px solid var(--sage-light); padding-left:16px; max-width:640px; }
   @media (max-width:860px){
@@ -276,17 +275,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @media (max-width:560px){ .process-row{ grid-template-columns:1fr; } }
 
   /* ===== Authority ===== */
-  .authority-grid{ display:grid; grid-template-columns:0.8fr 1.2fr; gap:60px; align-items:center; }
-  .authority-photo{ position:relative; }
-  .authority-photo img{ border-radius:var(--radius-lg); box-shadow:var(--shadow); border:6px solid var(--white); width:100%; height:100%; aspect-ratio:1/1; object-fit:cover; }
-  .authority-photo .quote-mark{ position:absolute; top:-22px; left:-22px; width:56px; height:56px; color:var(--lilac); opacity:0.9; }
+  .authority-grid{ display:block; max-width:960px; }
   .authority-copy .eyebrow{ margin-bottom:18px; }
-  .authority-copy h2{ font-size:clamp(26px,3vw,34px); line-height:1.2; margin-bottom:20px; }
+  .authority-copy h2{ font-size:clamp(26px,3vw,34px); line-height:1.2; margin-bottom:0; }
   .authority-copy > p{ font-size:17px; color:var(--ink-soft); line-height:1.7; }
   .authority-cols{ margin-top:34px; display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
-  .authority-col h4{ font-family:'Archivo',sans-serif; font-weight:700; font-size:15.5px; color:var(--purple-deep); margin-bottom:8px; }
+  .authority-col h4{ font-family:'Archivo',sans-serif; font-weight:700; font-size:15.5px; color:var(--green-deep); margin-bottom:8px; }
   .authority-col p{ font-size:14.5px; color:var(--ink-soft); line-height:1.55; }
-  @media (max-width:900px){ .authority-grid{ grid-template-columns:1fr; } .authority-photo{ max-width:340px; margin:0 auto;} }
   @media (max-width:600px){ .authority-cols{ grid-template-columns:1fr; } }
 
   /* ===== Bastidores (campo, marquee) ===== */
@@ -309,7 +304,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .fieldwork-photo{
     position:relative; border-radius:var(--radius-md); overflow:hidden;
     aspect-ratio:4/5; border:1px solid var(--line);
-    box-shadow:0 16px 32px -20px rgba(58,26,60,0.25);
+    box-shadow:0 16px 32px -20px rgba(30,60,46,0.25);
   }
   .fieldwork-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
   .fieldwork-card p{
@@ -321,7 +316,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tag-row{ display:flex; flex-wrap:wrap; gap:14px; }
   .tag-pill{
     padding:13px 22px; border-radius:100px; background:var(--white);
-    border:1px solid var(--line); font-size:14.5px; font-weight:600; color:var(--purple-deep);
+    border:1px solid var(--line); font-size:14.5px; font-weight:600; color:var(--green-deep);
     display:flex; align-items:center; gap:9px;
   }
   .tag-pill svg{ width:16px; height:16px; color:var(--sage-deep); }
@@ -339,7 +334,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     padding:22px 28px; box-sizing:border-box;
     transition:transform .3s ease, box-shadow .3s ease;
   }
-  .client-logo:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -22px rgba(58,26,60,0.3); }
+  .client-logo:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -22px rgba(30,60,46,0.3); }
   .client-logo img{
     max-width:190px; max-height:88px; width:auto; height:auto; object-fit:contain;
   }
@@ -388,11 +383,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display:flex; align-items:center; justify-content:center;
     color:var(--white); font-family:'Fraunces',serif; font-weight:650; font-size:15.5px;
   }
-  .testimonial-name{ font-size:14.5px; font-weight:700; color:var(--purple-deep); }
+  .testimonial-name{ font-size:14.5px; font-weight:700; color:var(--green-deep); }
   .testimonial-source{ display:flex; align-items:center; gap:6px; margin-top:2px; font-size:12.5px; color:var(--ink-soft); }
   .testimonial-source svg{ width:13px; height:13px; flex:none; }
   .proof-footer{ margin-top:32px; display:flex; align-items:center; gap:12px; font-size:14.5px; color:var(--ink-soft); }
-  .proof-footer a{ font-weight:700; color:var(--purple-deep); text-decoration:underline; text-underline-offset:3px; }
+  .proof-footer a{ font-weight:700; color:var(--green-deep); text-decoration:underline; text-underline-offset:3px; }
   @media (max-width:560px){ .testimonial-card{ flex:0 0 260px; width:260px; padding:24px 20px; } }
 
   /* ===== FAQ ===== */
@@ -401,12 +396,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .faq-item summary{
     list-style:none; cursor:pointer; padding:24px 0; display:flex;
     align-items:center; justify-content:space-between; gap:20px;
-    font-family:'Archivo',sans-serif; font-weight:700; font-size:16.5px; color:var(--purple-deep);
+    font-family:'Archivo',sans-serif; font-weight:700; font-size:16.5px; color:var(--green-deep);
   }
   .faq-item summary::-webkit-details-marker{ display:none; }
   .faq-item .plus{ width:22px; height:22px; flex:none; position:relative; }
   .faq-item .plus::before, .faq-item .plus::after{
-    content:""; position:absolute; background:var(--purple); border-radius:2px;
+    content:""; position:absolute; background:var(--green); border-radius:2px;
   }
   .faq-item .plus::before{ top:50%; left:0; right:0; height:2px; transform:translateY(-50%); }
   .faq-item .plus::after{ left:50%; top:0; bottom:0; width:2px; transform:translateX(-50%); transition:transform .25s ease; }
@@ -415,19 +410,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* ===== Final CTA ===== */
   .final-cta{
-    background:linear-gradient(160deg, var(--purple-deep), var(--purple) 70%);
+    background:linear-gradient(160deg, var(--green-deep), var(--green) 70%);
     border-radius:var(--radius-lg); padding:72px 60px; text-align:center;
     position:relative; overflow:hidden; color:var(--white);
   }
   .final-cta::before{
     content:""; position:absolute; inset:0;
     background: radial-gradient(600px 300px at 15% 0%, rgba(174,211,194,0.18), transparent 60%),
-                radial-gradient(500px 260px at 85% 100%, rgba(169,130,183,0.25), transparent 60%);
+                radial-gradient(500px 260px at 85% 100%, rgba(174,211,194,0.22), transparent 60%);
   }
   .final-cta-inner{ position:relative; z-index:1; max-width:640px; margin:0 auto; }
   .final-cta h2{ color:var(--white); font-size:clamp(28px,3.6vw,42px); line-height:1.15; }
   .final-cta p{ margin-top:18px; color:rgba(255,255,255,0.8); font-size:17px; line-height:1.65; }
-  .final-cta .btn-primary{ margin-top:32px; background:var(--sage-light); color:var(--purple-deep); box-shadow:none; }
+  .final-cta .btn-primary{ margin-top:32px; background:var(--sage-light); color:var(--green-deep); box-shadow:none; }
   .final-cta .btn-primary:hover{ background:var(--white); }
   .final-cta .hero-microcopy{ justify-content:center; margin-top:16px; color:rgba(255,255,255,0.65); }
   .final-cta .hero-microcopy svg{ color:var(--sage-light); }
@@ -441,19 +436,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .footer-text{ font-size:13.5px; color:var(--ink-soft); line-height:1.6; }
   .footer-links{ display:flex; gap:20px; font-size:13.5px; }
   .footer-links a{ text-decoration:none; color:var(--ink-soft); }
-  .footer-links a:hover{ color:var(--purple-deep); }
+  .footer-links a:hover{ color:var(--green-deep); }
   .footer-address{ margin-top:20px; font-size:13px; color:var(--ink-soft); }
 
   /* ===== Sticky mobile CTA ===== */
   .mobile-sticky{
     display:none; position:fixed; left:0; right:0; bottom:0; z-index:60;
-    background:var(--purple-deep); padding:12px 16px;
+    background:var(--green-deep); padding:12px 16px;
     padding-bottom:calc(12px + env(safe-area-inset-bottom));
     box-shadow:0 -10px 30px rgba(0,0,0,0.25);
   }
   .mobile-sticky a{
     display:flex; align-items:center; justify-content:center; gap:10px;
-    background:var(--sage-light); color:var(--purple-deep); font-weight:700;
+    background:var(--sage-light); color:var(--green-deep); font-weight:700;
     border-radius:100px; padding:14px; text-decoration:none; font-size:15.5px;
   }
   @media (max-width:760px){
@@ -489,13 +484,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ TOPBAR ============ -->
 <header class="topbar">
   <div class="wrap">
-    <a href="#topo" class="logo" aria-label="Pamela Neto Consultoria Ambiental">
-      <svg class="logo-mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M14 40 C14 22, 30 10, 48 13 C44 30, 32 42, 14 40 Z" fill="currentColor"/>
-        <path d="M14 40 C22 34, 30 22, 44 16" stroke="var(--cream)" stroke-width="1.4" stroke-linecap="round"/>
-      </svg>
-      <span class="logo-text">Pamela Neto<small>Consultoria Ambiental</small></span>
-    </a>
     <div class="topbar-contact">
       <a class="topbar-phone" href="tel:+5511975652171">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -539,12 +527,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <div class="hero-visual">
-      <div class="hero-photo-frame">
-        <img src="assets/pamela-hero.jpg" alt="Pamela Neto, engenheira ambiental e sanitarista, responsável técnica da consultoria" width="770" height="940">
-      </div>
-      <div class="hero-badge">
-        <span class="num">2014</span>
-        <span class="lbl">Atuando com licenciamento e regularização ambiental para empresas</span>
+      <div class="hero-panel">
+        <svg class="hero-panel-leaf" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <path d="M40 150 C30 90, 70 40, 150 30 C140 90, 100 150, 40 150 Z" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M40 150 C70 120, 100 90, 140 45" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+        <div class="hero-badge">
+          <span class="num">2014</span>
+          <span class="lbl">Atuando com licenciamento e regularização ambiental para empresas</span>
+        </div>
       </div>
     </div>
   </div>
@@ -656,14 +647,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section-pad">
   <div class="wrap">
     <div class="authority-grid">
-      <div class="authority-photo">
-        <svg class="quote-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 22c0-8 5-14 12-16l1.5 3.5C14.5 11 12 14 12 18h6v10H6v-6zM22 22c0-8 5-14 12-16l1.5 3.5C30.5 11 28 14 28 18h6v10H22v-6z" fill="currentColor"/></svg>
-        <img src="assets/pamela-perfil.jpg" alt="Pamela Neto em seu escritório" width="460" height="460">
-      </div>
       <div class="authority-copy">
         <span class="eyebrow">Quem vai conduzir a análise</span>
         <h2>Orientação técnica próxima, clara e responsável</h2>
-        <p>Sou Pamela Neto, Engenheira Ambiental e Sanitarista registrada no CREA-SP, com especialização em Licenciamento Ambiental e atuação profissional na área desde 2014. Já atuei em projetos para empreendimentos privados, administração pública municipal e organizações do setor agroambiental, sempre com comunicação objetiva e soluções adaptadas à realidade de cada operação.</p>
         <div class="authority-cols">
           <div class="authority-col">
             <h4>Análise personalizada</h4>
@@ -702,10 +688,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>Avaliação de Estação de Tratamento de Água (ETA)</p>
         </div>
         <div class="fieldwork-card">
-          <div class="fieldwork-photo"><img src="assets/bastidores/visita-apa.jpg" alt="Visita técnica em área verde para avaliação ambiental" loading="lazy"></div>
-          <p>Visita em área verde para movimentação de terra em APA</p>
-        </div>
-        <div class="fieldwork-card">
           <div class="fieldwork-photo"><img src="assets/bastidores/outorga-poco.jpg" alt="Inspeção de poço para processo de outorga" loading="lazy"></div>
           <p>Inspeção para dispensa de outorga de poço</p>
         </div>
@@ -721,10 +703,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="fieldwork-card">
             <div class="fieldwork-photo"><img src="assets/bastidores/estacao-tratamento-agua.jpg" alt="" loading="lazy"></div>
             <p>Avaliação de Estação de Tratamento de Água (ETA)</p>
-          </div>
-          <div class="fieldwork-card">
-            <div class="fieldwork-photo"><img src="assets/bastidores/visita-apa.jpg" alt="" loading="lazy"></div>
-            <p>Visita em área verde para movimentação de terra em APA</p>
           </div>
           <div class="fieldwork-card">
             <div class="fieldwork-photo"><img src="assets/bastidores/outorga-poco.jpg" alt="" loading="lazy"></div>
@@ -799,7 +777,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"A Consultoria Ambiental Pamela Neto entregou toda a documentação necessária e realizou acompanhamento constante do andamento do projeto de supressão de vegetação. Demonstrou comprometimento, proatividade e excelente atendimento no processo com seus feedback de como estavam as etapas do processo. Excelente serviço prestado!"</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#3E5C76;">N</span>
+            <span class="testimonial-avatar" style="background:#2C4E3E;">N</span>
             <div>
               <div class="testimonial-name">Natanael Barros</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -821,7 +799,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"Contratamos os serviços de licenças ambientais com a Sra. Pamela, desde o início, a partir da proposta até a finalização dos serviços, tivemos acompanhamento no processo. Recomendo pela seriedade e profissionalismo."</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#B8863B;">F</span>
+            <span class="testimonial-avatar" style="background:#5E8F78;">F</span>
             <div>
               <div class="testimonial-name">Fabio Larrubia</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -832,7 +810,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"Pamela foi extremamente atenciosa, demonstrou muita competência e objetividade nas informações e orientações que precisávamos. Recomendo muito!!"</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#3A1A3C;">D</span>
+            <span class="testimonial-avatar" style="background:#2F5845;">D</span>
             <div>
               <div class="testimonial-name">Denise Hachul</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -854,7 +832,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"A Pamela sempre foi muito dedicada em tudo o que faz, com certeza uma excelente profissional, super atenciosa e inteligente! Recomendo muito!!!"</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#A9645B;">J</span>
+            <span class="testimonial-avatar" style="background:#4B7F68;">J</span>
             <div>
               <div class="testimonial-name">Janaina Buzetto</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -865,7 +843,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"Profissional séria e eficiente."</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#8B6BA0;">R</span>
+            <span class="testimonial-avatar" style="background:#3F6B56;">R</span>
             <div>
               <div class="testimonial-name">Rafaela Bianco</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -876,7 +854,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
           <p class="testimonial-quote">"Ótima profissional!"</p>
           <div class="testimonial-author">
-            <span class="testimonial-avatar" style="background:#5B2A5C;">L</span>
+            <span class="testimonial-avatar" style="background:#35604C;">L</span>
             <div>
               <div class="testimonial-name">Luciana SaaD</div>
               <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -888,7 +866,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"A Consultoria Ambiental Pamela Neto entregou toda a documentação necessária e realizou acompanhamento constante do andamento do projeto de supressão de vegetação. Demonstrou comprometimento, proatividade e excelente atendimento no processo com seus feedback de como estavam as etapas do processo. Excelente serviço prestado!"</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#3E5C76;">N</span>
+              <span class="testimonial-avatar" style="background:#2C4E3E;">N</span>
               <div>
                 <div class="testimonial-name">Natanael Barros</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -910,7 +888,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"Contratamos os serviços de licenças ambientais com a Sra. Pamela, desde o início, a partir da proposta até a finalização dos serviços, tivemos acompanhamento no processo. Recomendo pela seriedade e profissionalismo."</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#B8863B;">F</span>
+              <span class="testimonial-avatar" style="background:#5E8F78;">F</span>
               <div>
                 <div class="testimonial-name">Fabio Larrubia</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -921,7 +899,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"Pamela foi extremamente atenciosa, demonstrou muita competência e objetividade nas informações e orientações que precisávamos. Recomendo muito!!"</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#3A1A3C;">D</span>
+              <span class="testimonial-avatar" style="background:#2F5845;">D</span>
               <div>
                 <div class="testimonial-name">Denise Hachul</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -943,7 +921,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"A Pamela sempre foi muito dedicada em tudo o que faz, com certeza uma excelente profissional, super atenciosa e inteligente! Recomendo muito!!!"</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#A9645B;">J</span>
+              <span class="testimonial-avatar" style="background:#4B7F68;">J</span>
               <div>
                 <div class="testimonial-name">Janaina Buzetto</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -954,7 +932,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"Profissional séria e eficiente."</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#8B6BA0;">R</span>
+              <span class="testimonial-avatar" style="background:#3F6B56;">R</span>
               <div>
                 <div class="testimonial-name">Rafaela Bianco</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -965,7 +943,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="testimonial-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
             <p class="testimonial-quote">"Ótima profissional!"</p>
             <div class="testimonial-author">
-              <span class="testimonial-avatar" style="background:#5B2A5C;">L</span>
+              <span class="testimonial-avatar" style="background:#35604C;">L</span>
               <div>
                 <div class="testimonial-name">Luciana SaaD</div>
                 <div class="testimonial-source"><svg><use href="#ic-google"/></svg>Avaliação no Google</div>
@@ -1049,10 +1027,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <div class="footer-row">
       <div class="footer-brand">
-        <svg class="logo-mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="color:var(--purple);">
+        <svg class="logo-mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="color:var(--green);">
           <path d="M14 40 C14 22, 30 10, 48 13 C44 30, 32 42, 14 40 Z" fill="currentColor"/>
         </svg>
-        <span class="footer-text"><strong style="color:var(--purple-deep);">Pamela Neto Consultoria Ambiental</strong><br>Engenheira Ambiental e Sanitarista, CREA-SP | Itatiba/SP</span>
+        <span class="footer-text"><strong style="color:var(--green-deep);">Pamela Neto Consultoria Ambiental</strong><br>Engenheira Ambiental e Sanitarista, CREA-SP | Itatiba/SP</span>
       </div>
       <div class="footer-links">
         <a class="wa-cta" href="#">WhatsApp</a>
