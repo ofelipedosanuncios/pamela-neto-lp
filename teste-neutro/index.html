@@ -151,14 +151,37 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-bottom:1px solid var(--line);
   }
   .topbar .wrap{
-    display:flex; align-items:center; justify-content:flex-end;
-    padding-top:14px; padding-bottom:14px;
+    display:flex; align-items:center; justify-content:space-between;
+    gap:16px; padding-top:14px; padding-bottom:14px;
+  }
+  .topbar-label{
+    margin:0; flex:1 1 auto; min-width:0;
+    font-size:12.5px; font-weight:600; line-height:1.3;
+    letter-spacing:0.10em; text-transform:uppercase;
+    color:var(--green); text-wrap:balance;
   }
   .logo-mark{ width:34px; height:34px; color:var(--green); flex:none; }
-  .topbar-contact{ display:flex; align-items:center; gap:18px; }
+  .topbar-contact{ display:flex; align-items:center; gap:18px; flex:none; }
   .topbar-phone{ display:flex; align-items:center; gap:7px; font-size:14.5px; font-weight:600; color:var(--ink); text-decoration:none; }
   .topbar-phone svg{ width:16px; height:16px; color:var(--sage-deep); }
-  @media (max-width:640px){ .topbar-phone span{display:none;} }
+  @media (max-width:640px){
+    .topbar-phone span{display:none;}
+    .topbar .wrap{
+      flex-wrap:wrap; gap:8px 10px;
+      padding-top:10px; padding-bottom:10px;
+    }
+    .topbar-label{
+      flex:1 1 100%;
+      font-size:12.5px; letter-spacing:0.02em; text-transform:none;
+      white-space:nowrap;
+    }
+    .topbar-contact{ margin-left:auto; }
+    .topbar-contact .btn{ padding:10px 16px; font-size:13.5px; }
+  }
+  @media (max-width:360px){
+    .topbar-label{ font-size:11.5px; letter-spacing:0.01em; }
+    .topbar-contact .btn{ padding:10px 14px; font-size:13px; }
+  }
 
   /* ===== decorative leaf svg ===== */
   .leaf-bg{ position:absolute; pointer-events:none; z-index:0; opacity:0.55; }
@@ -166,12 +189,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ===== Hero ===== */
   .hero{ position:relative; padding:64px 0 90px; overflow:hidden; }
   .hero .wrap{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center; position:relative; z-index:1; }
-  .hero-copy .eyebrow{ margin-bottom:22px; }
   .hero h1{ font-size:clamp(34px, 4.4vw, 54px); line-height:1.08; }
   .hero-sub{ margin-top:22px; font-size:19px; line-height:1.65; color:var(--ink-soft); max-width:520px; }
   .hero-cta-row{ margin-top:34px; display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
-  .hero-microcopy{ font-size:14px; color:var(--ink-soft); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-  .hero-microcopy svg{ width:15px; height:15px; color:var(--sage-deep); flex:none; }
+  .hero-microcopy{ font-size:14px; color:var(--ink-soft); display:flex; align-items:flex-start; gap:8px; }
+  .hero-microcopy svg{ width:15px; height:15px; color:var(--sage-deep); flex:none; margin-top:2px; }
+  .hero-microcopy-list{ display:flex; flex-direction:column; gap:3px; min-width:0; }
+  .hero-microcopy-item{ display:block; white-space:nowrap; }
+  .hero-microcopy-item::before{ content:"·\00a0"; }
+  @media (max-width:480px){
+    .hero-cta-row .hero-microcopy{ font-size:12.5px; }
+  }
+  @media (max-width:380px){
+    .hero-cta-row .hero-microcopy{ font-size:11.5px; }
+  }
+  @media (max-width:340px){
+    .hero-cta-row .hero-microcopy{ font-size:10.5px; }
+  }
   .hero-credentials{ margin-top:38px; display:flex; flex-wrap:wrap; gap:22px 30px; }
   .cred-item{ display:flex; align-items:center; gap:10px; font-size:14.5px; font-weight:600; color:var(--ink); }
   .cred-item svg{ width:20px; height:20px; color:var(--sage-deep); flex:none; }
@@ -228,6 +262,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* ===== Problem cards ===== */
   .bg-paper{ background:var(--paper); }
+  .section-sep{ border-top:1px solid var(--line); }
   .grid-4{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
   .situation-card{
     background:var(--white); border-radius:var(--radius-md);
@@ -435,7 +470,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .final-cta p{ margin-top:18px; color:rgba(255,255,255,0.8); font-size:17px; line-height:1.65; }
   .final-cta .btn-primary{ margin-top:32px; background:var(--sage-light); color:var(--green-deep); box-shadow:none; }
   .final-cta .btn-primary:hover{ background:var(--white); }
-  .final-cta .hero-microcopy{ justify-content:center; margin-top:16px; color:rgba(255,255,255,0.65); }
+  .final-cta .hero-microcopy{ justify-content:center; align-items:center; margin-top:16px; color:rgba(255,255,255,0.65); }
   .final-cta .hero-microcopy svg{ color:var(--sage-light); }
   @media (max-width:700px){ .final-cta{ padding:52px 26px; } }
 
@@ -510,6 +545,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ TOPBAR ============ -->
 <header class="topbar">
   <div class="wrap">
+    <p class="topbar-label">Licenciamento ambiental para empresas</p>
     <div class="topbar-contact">
       <a class="topbar-phone" href="tel:+5511975652171">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -533,7 +569,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </svg>
   <div class="wrap">
     <div class="hero-copy">
-      <span class="eyebrow">Licenciamento ambiental para empresas</span>
       <h1>Sua empresa precisa obter, renovar ou regularizar uma licença ambiental?</h1>
       <p class="hero-sub">Descubra quais exigências se aplicam à sua atividade e conduza o processo com orientação técnica direta da engenheira responsável, do diagnóstico ao protocolo.</p>
       <div class="hero-cta-row">
@@ -543,11 +578,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
         <span class="hero-microcopy">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          Resposta em até 30 minutos em horário comercial · Atendimento em Itatiba, Campinas e região
+          <span class="hero-microcopy-list">
+            <span class="hero-microcopy-item">Resposta em até 30 minutos em horário comercial</span>
+            <span class="hero-microcopy-item">Atendimento em Itatiba, Campinas e região</span>
+          </span>
         </span>
       </div>
       <div class="hero-credentials">
-        <span class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Engenheira Ambiental e Sanitarista, CREA-SP</span>
+        <span class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Engenharia Ambiental e Sanitarista, CREA-SP</span>
         <span class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Atuação ambiental desde 2014</span>
         <span class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Atendimento direto, sem intermediários</span>
       </div>
@@ -703,7 +741,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ BASTIDORES ============ -->
-<section class="section-pad bg-paper">
+<section class="section-pad section-sep">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Bastidores do trabalho de campo</span>
@@ -1063,7 +1101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg class="logo-mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="color:var(--green);">
           <path d="M14 40 C14 22, 30 10, 48 13 C44 30, 32 42, 14 40 Z" fill="currentColor"/>
         </svg>
-        <span class="footer-text"><strong style="color:var(--ink);">Pamela Neto Consultoria Ambiental</strong><br>Engenheira Ambiental e Sanitarista, CREA-SP | Itatiba/SP</span>
+        <span class="footer-text"><strong style="color:var(--ink);">Pamela Neto Consultoria Ambiental</strong><br>Engenharia Ambiental e Sanitarista, CREA-SP | Itatiba/SP</span>
       </div>
       <div class="footer-links">
         <a class="wa-cta" href="#">WhatsApp</a>
